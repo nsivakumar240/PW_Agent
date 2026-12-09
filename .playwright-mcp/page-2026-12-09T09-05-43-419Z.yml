@@ -1,0 +1,30 @@
+- generic [ref=e116]:
+  - generic [ref=e117]:
+    - banner [ref=e118]:
+      - generic [ref=e119]:
+        - generic [ref=e120]:
+          - button "Open Menu" [ref=e121] [cursor=pointer]
+          - img "Open Menu" [ref=e122]
+        - generic [ref=e123]: Swag Labs
+        - button "Cart, empty" [ref=e126]
+      - button "Back to products" [ref=e129] [cursor=pointer]
+    - main [ref=e130]:
+      - generic [ref=e132]:
+        - img "Sauce Labs Onesie" [ref=e134]
+        - generic [ref=e135]:
+          - generic [ref=e136]: Sauce Labs Onesie
+          - generic [ref=e137]: Rib snap infant onesie for the junior automation engineer in development. Reinforced 3-snap bottom closure, two-needle hemmed sleeved and bottom won't unravel.
+          - generic [ref=e138]: $7.99
+          - button "Add to cart" [ref=e139] [cursor=pointer]
+  - contentinfo [ref=e140]:
+    - list [ref=e141]:
+      - listitem [ref=e142]:
+        - link "X" [ref=e143] [cursor=pointer]:
+          - /url: https://x.com/saucelabs
+      - listitem [ref=e144]:
+        - link "Facebook" [ref=e145] [cursor=pointer]:
+          - /url: https://www.facebook.com/saucelabs
+      - listitem [ref=e146]:
+        - link "LinkedIn" [ref=e147] [cursor=pointer]:
+          - /url: https://www.linkedin.com/company/sauce-labs/
+    - generic [ref=e148]: © 2026 Sauce Labs. All Rights Reserved. Terms of Service | Privacy Policy
